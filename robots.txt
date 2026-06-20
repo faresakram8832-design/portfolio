@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://faresakram.netlify.app/sitemap.xml

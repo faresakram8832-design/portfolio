@@ -1,0 +1,566 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <!-- PWA Manifest -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0a">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fares Akram">
+  <!-- Preload critical image -->
+  <link rel="preload" as="image" href="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-main.jpg.png">
+  <title>Fares Akram Mohamed — Account Manager & Digital Marketing Specialist</title>
+  <meta name="description" content="Account Manager & Team Leader with 2.5+ years of experience in digital marketing and rebranding for major F&B brands in Egypt. Available for remote & hybrid opportunities.">
+  <meta name="keywords" content="Fares Akram, Account Manager, Digital Marketing, Rebranding, Alexandria Egypt, Brand Strategy, Team Leader">
+  <meta name="author" content="Fares Akram Mohamed">
+
+  <!-- Open Graph (LinkedIn, Facebook, WhatsApp Preview) -->
+  <meta property="og:title" content="Fares Akram — Account Manager & Digital Marketing">
+  <meta property="og:description" content="2.5+ years managing major F&B brands. Specializing in rebranding strategies and high-impact campaigns.">
+  <meta property="og:image" content="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-main.jpg.png">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="en_US">
+
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Fares Akram — Account Manager">
+  <meta name="twitter:description" content="Digital Marketing & Brand Strategy Specialist">
+  
+  <!-- PWA Meta Tags -->
+  <link rel="manifest" href="manifest.json">
+  <meta name="theme-color" content="#0a0a0a">
+  <link rel="apple-touch-icon" href="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-main.jpg.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="Fares Akram">
+  
+  <meta name="twitter:image" content="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-main.jpg.png">
+
+  <!-- Schema.org Person Markup -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Fares Akram Mohamed",
+    "jobTitle": "Account Manager & Team Leader",
+    "email": "faresakrm944@gmail.com",
+    "telephone": "+201277188784",
+    "address": { "@type": "PostalAddress", "addressLocality": "Alexandria", "addressCountry": "EG" },
+    "sameAs": [
+      "https://www.linkedin.com/in/fares-akram/",
+      "https://www.instagram.com/faresakram_11/"
+    ]
+  }
+  </script>
+
+  <!-- Dark Mode Persistence (runs before render to avoid flash) -->
+  <script>
+    (function() {
+      const saved = localStorage.getItem('theme');
+      if (saved === 'light') document.documentElement.setAttribute('data-theme', 'light');
+    })();
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="preconnect" href="https://cdnjs.cloudflare.com">
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="css/style.css">
+  <!-- Google Analytics (replace G-XXXXXXXXXX with your ID) -->
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+    gtag('config', 'G-XXXXXXXXXX');
+  </script>
+</head>
+<body>
+
+  <div class="preloader" id="preloader">
+    <div class="curtain curtain-left"></div>
+    <div class="curtain curtain-right"></div>
+    <div class="loader-content">
+      <div class="fw-logo cinematic-type">FARES AKRAM</div>
+    </div>
+  </div>
+  
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div id="particles-js"></div>
+
+  <!-- Back to Top Button -->
+  <button id="backToTop" class="back-to-top" aria-label="Back to top">
+    <i class="fas fa-chevron-up"></i>
+  </button>
+
+  <!-- Sticky Mobile CTA -->
+  <div class="sticky-mobile-cta" id="stickyMobileCta">
+    <a href="#contact" class="sticky-cta-btn">
+      <i class="fas fa-paper-plane"></i>
+      <span>Hire Me</span>
+    </a>
+    <button class="sticky-share-btn" id="sharePortfolioBtn">
+      <i class="fas fa-share-alt"></i>
+      <span>Share</span>
+    </button>
+  </div>
+
+  <div class="frozen-header">Account Manager • Team Leader</div>
+<div class="music-controller">
+    <button id="musicBtn" class="music-btn" aria-label="Play Background Music">
+      <div class="music-visualizer" id="musicVisualizer" style="display: none;">
+        <span></span><span></span><span></span><span></span>
+      </div>
+      <i id="musicIcon" class="fas fa-play"></i>
+    </button>
+    <audio id="bgMusic" loop>
+        <source src="https://raw.githubusercontent.com/faresakrm11111-lab/music/main/background.webm" type="audio/webm">
+    </audio>
+</div>
+  <nav id="navbar">
+    <div class="logo" onclick="window.scrollTo({top: 0, behavior: 'smooth'})">Fares Akram</div>
+    <div class="menu-toggle" id="menuToggle">
+      <span></span>
+      <span></span>
+      <span></span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+        <li><a href="#home" data-text="Home">Home</a></li>
+        <li><a href="#expertise" data-text="Expertise">Expertise</a></li>
+        <li><a href="#work" data-text="Work">Work</a></li>
+        <li><a href="#experience" data-text="Experience">Experience</a></li>
+        <li><a href="#contact" data-text="Contact">Contact</a></li>
+        <li class="theme-picker">
+          <button class="theme-btn" data-color="#d4a574" style="background: #d4a574;" aria-label="Gold Theme"></button>
+          <button class="theme-btn" data-color="#9b59b6" style="background: #9b59b6;" aria-label="Purple Theme"></button>
+          <button class="theme-btn" data-color="#2ecc71" style="background: #2ecc71;" aria-label="Green Theme"></button>
+          <button class="theme-btn" data-color="#e74c3c" style="background: #e74c3c;" aria-label="Red Theme"></button>
+        </li>
+      </ul>
+    <button id="themeToggle" class="theme-toggle" aria-label="Toggle Theme">
+      <i class="fas fa-moon"></i>
+    </button>
+  </nav>
+
+  <section id="home" class="hero visible">
+    <!-- Ultra Premium Hero Architecture -->
+    <div class="massive-mask-text">DIGITAL</div>
+    <!-- Aurora animated background acting as fast fluid fallback -->
+    <div class="aurora-bg">
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+    </div>
+    
+    <div class="hero-grid" style="position:relative; z-index:2;">
+      <div class="hero-text">
+        <div class="reveal-wrapper label"><span id="typed-text" class="reveal-item"></span></div>
+        <div class="reveal-wrapper">
+          <h1 class="reveal-item staggered-title">
+            <span>Building</span> <span>Brands,</span><br>
+            <span>Leading</span> <span class="highlight">Teams</span>
+          </h1>
+        </div>
+        <div class="reveal-wrapper">
+          <p class="reveal-item" style="max-width: 600px;">
+            Account Manager and Team Leader with 2.5+ years of experience in digital marketing, 
+            specializing in rebranding strategies and managing high-impact campaigns for major F&B brands.
+          </p>
+        </div>
+
+        <div class="cta-buttons reveal-wrapper">
+          <div class="reveal-item" style="display:flex; gap:15px; flex-wrap:wrap;">
+            <a href="#contact" class="btn btn-primary">Let's Work Together</a>
+            <a href="#work" class="btn btn-secondary">View Portfolio</a>
+            <a href="https://drive.google.com/file/d/1x8YFdnpLJx92-AGf9v5slOoX5o4SHo3f/view" target="_blank" class="btn btn-secondary cv-btn"><i class="fas fa-download" style="margin-right: 8px;"></i> Download CV</a>
+          </div>
+        </div>
+
+        <div class="hero-stats">
+          <div class="stat-item">
+            <div class="stat-number" data-target="2" data-suffix=".5+">0</div>
+            <div class="stat-label">Years Experience</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="10" data-suffix="+">0</div>
+            <div class="stat-label">Accounts Managed</div>
+          </div>
+          <div class="stat-item">
+            <div class="stat-number" data-target="5" data-suffix="+">0</div>
+            <div class="stat-label">Major Brands</div>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-image-container">
+        <div class="hero-image-main">
+          <img src="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-main.jpg.png" alt="Fares Akram">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee-container">
+    <div class="marquee-content">
+      <span>BRAND STRATEGY</span>
+      <span class="marquee-dot">•</span>
+      <span>ACCOUNT MANAGEMENT</span>
+      <span class="marquee-dot">•</span>
+      <span>DIGITAL MARKETING</span>
+      <span class="marquee-dot">•</span>
+      <span>TEAM LEADERSHIP</span>
+      <span class="marquee-dot">•</span>
+      <span>BRAND STRATEGY</span>
+      <span class="marquee-dot">•</span>
+      <span>ACCOUNT MANAGEMENT</span>
+      <span class="marquee-dot">•</span>
+      <span>DIGITAL MARKETING</span>
+      <span class="marquee-dot">•</span>
+      <span>TEAM LEADERSHIP</span>
+    </div>
+  </div>
+
+  <section id="expertise" class="bento-section">
+    <div class="section-header">
+      <div class="section-label">Expertise</div>
+      <h2>About & Skills</h2>
+    </div>
+
+    <div class="bento-grid">
+      <!-- Bio Box -->
+      <div class="bento-card bento-large">
+        <h3>Building Better Brands</h3>
+        <p>Hi, I'm Fares Akram Mohamed, an Account Manager and Team Leader with 2.5+ years of experience in the digital marketing landscape. I specialize in successful rebranding strategies and leading multidisciplinary teams to deliver exceptional results.</p>
+        <div class="bento-stats">
+          <div><br><strong>2.5+</strong> Years Exp</div>
+          <div><br><strong>10+</strong> Accounts</div>
+          <div><br><strong>5+</strong> Major Brands</div>
+        </div>
+      </div>
+
+      <!-- Location Box -->
+      <div class="bento-card bento-small bento-location">
+        <i class="fas fa-map-marker-alt" style="font-size: 24px; color: var(--highlight); margin-bottom: 10px;"></i>
+        <h4>Alexandria, Egypt</h4>
+        <span style="font-size: 12px; color: var(--text-dim);">Available Remote</span>
+      </div>
+
+      <!-- Skills Box -->
+      <div class="bento-card bento-medium bento-skills">
+        <h3>Core Competencies</h3>
+        <div class="bento-tags">
+          <span>Account Mgmt</span>
+          <span>B2B & B2C</span>
+          <span>Rebranding</span>
+          <span>Social Media</span>
+          <span>Digital Strategy</span>
+          <span>Team Leadership</span>
+          <span>Analytics</span>
+        </div>
+      </div>
+
+      <!-- Tools Box -->
+      <div class="bento-card bento-medium bento-tools">
+        <h3>Tools & Platforms</h3>
+        <div class="bento-tags highlight-tags">
+          <span>Meta Suite</span>
+          <span>Trello</span>
+          <span>Notion</span>
+          <span>Google Workspace</span>
+          <span>Canva</span>
+        </div>
+      </div>
+
+      <!-- Education Box -->
+      <div class="bento-card bento-small bento-edu">
+        <i class="fas fa-graduation-cap" style="font-size: 24px; color: var(--highlight); margin-bottom: 10px;"></i>
+        <h4>Industrial Tech (IT)</h4>
+        <span style="font-size: 12px; color: var(--text-dim);">Class of 2028</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="work" class="work-section">
+    <div class="section-header">
+      <div class="section-label">Portfolio</div>
+      <h2>Selected Work</h2>
+      <p>
+        A collection of recent campaigns and content that showcase my approach to social media marketing and brand storytelling.
+      </p>
+    </div>
+
+    <div class="portfolio-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="rebranding">Rebranding</button>
+      <button class="filter-btn" data-filter="social">Social Media</button>
+    </div>
+
+    <div class="work-grid horizontal-gallery">
+      <div class="work-item" data-category="social" data-title="Instagram Campaign">
+        <a href="https://www.instagram.com/reel/DO3zcB_CV52/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" style="display:inline-block; position:relative; width: 100%;">
+          <img src="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-photo5.jpg.JPG" alt="Instagram Reel" width="350" loading="lazy" style="width: 100%; border-radius: 12px; transition: transform 0.4s;">
+        </a>
+        <div class="project-tags">
+          <span class="project-tag">Social Media</span>
+          <span class="project-tag">Video Campaign</span>
+        </div>
+      </div>
+      
+      <div class="work-item" data-category="social" data-title="Brand Story">
+        <a href="https://www.instagram.com/reel/DPRSo-8j9lq/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" style="display:inline-block; position:relative; width: 100%;">
+          <img src="https://github.com/faresakrm11111-lab/my-images/blob/e09f36cbd39296498ea83e5b4ad2f54510f5dfa0/fares-photo6.jpg.png?raw=true" alt="Instagram Reel" width="350" loading="lazy" style="width: 100%; border-radius: 12px; transition: transform 0.4s;">
+        </a>
+        <div class="project-tags">
+          <span class="project-tag">Content Strategy</span>
+          <span class="project-tag">Reels</span>
+        </div>
+      </div>
+      
+      <div class="work-item" data-category="social" data-title="Event Coverage">
+        <a href="https://www.instagram.com/reel/DPT3MlrijxV/?utm_source=ig_web_copy_link&igsh=MzRlODBiNWFlZA==" target="_blank" style="display:inline-block; position:relative; width: 100%;">
+          <img src="https://github.com/faresakrm11111-lab/my-images/blob/e09f36cbd39296498ea83e5b4ad2f54510f5dfa0/fares-photo7.jpg.png?raw=true" alt="Instagram Reel" width="350" loading="lazy" style="width: 100%; border-radius: 12px; transition: transform 0.4s;">
+        </a>
+        <div class="project-tags">
+          <span class="project-tag">Event Coverage</span>
+          <span class="project-tag">Media</span>
+        </div>
+      </div>
+      
+      <div class="work-item-image" data-category="rebranding" data-title="Brand Identity">
+        <img src="https://cdn.jsdelivr.net/gh/akrmfares07-byte/photo@main/fares-photo2.jpg.JPG" alt="Fares Akram" loading="lazy" style="width: 100%; border-radius: 12px; transition: transform 0.4s; cursor: pointer;">
+        <div class="project-tags">
+          <span class="project-tag">Rebranding</span>
+          <span class="project-tag">Identity</span>
+        </div>
+      </div>
+      
+      <div class="work-item-image" data-category="rebranding" data-title="Logo Design">
+        <img src="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-photo3.jpg.JPG" alt="Fares Akram" loading="lazy" style="width: 100%; border-radius: 12px; transition: transform 0.4s; cursor: pointer;">
+        <div class="project-tags">
+          <span class="project-tag">Logo Design</span>
+          <span class="project-tag">Visuals</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience-section">
+    <div class="section-header">
+      <div class="section-label">Career Journey</div>
+      <h2>Work Experience</h2>
+    </div>
+
+    <div class="experience-timeline">
+      <div class="timeline-item reveal-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Account Manager | Team Leader</h3>
+          <p class="experience-meta">Rebranding Marketing Agency | 2023 – Present | Alexandria, Egypt</p>
+          <ul>
+            <li>Managed full rebranding strategies for major F&B brands (Sheikh El Mandi, Bazooka, Doshka, Strella, Shrimp Zone)</li>
+            <li>Led two large multidisciplinary teams ensuring smooth workflow and on-time delivery</li>
+            <li>Built and maintained strong client relationships as main point of contact</li>
+            <li>Planned content calendars and coordinated brand messaging across digital platforms</li>
+            <li>Delivered detailed performance reports with optimization recommendations</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Freelance Account Manager</h3>
+          <p class="experience-meta">Remote</p>
+          <ul>
+            <li>Managed international client accounts, including Libyan-based businesses</li>
+            <li>Delivered full account management services from onboarding to reporting</li>
+            <li>Worked across both B2B and B2C accounts</li>
+            <li>Coordinated with designers, content creators, and media teams</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Account Manager</h3>
+          <p class="experience-meta">Forsa Educational Platform (Forsetna) | Present</p>
+          <ul>
+            <li>Led digital communication and social media strategy</li>
+            <li>Scheduled and published educational content for student audiences</li>
+            <li>Coordinated with academic content creators</li>
+            <li>Ensured consistent branding across platforms</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Account Manager</h3>
+          <p class="experience-meta">Udjat Marketing Agency</p>
+          <ul>
+            <li>Managed multiple client accounts simultaneously</li>
+            <li>Coordinated between clients and internal teams</li>
+            <li>Monitored campaign performance and supported strategic improvements</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="timeline-item reveal-item">
+        <div class="timeline-dot"></div>
+        <div class="timeline-content">
+          <h3>Account Manager</h3>
+          <p class="experience-meta">V Marketing Agency</p>
+          <ul>
+            <li>Handled end-to-end account management for several brands</li>
+            <li>Maintained clear communication with clients</li>
+            <li>Supported branding, content strategy, and digital campaign execution</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact-section">
+    <div class="section-header">
+      <div class="section-label">Get In Touch</div>
+      <h2>Let's Connect</h2>
+    </div>
+
+    <div class="contact-layout">
+      <!-- Contact Info Left -->
+      <div class="contact-info">
+        <div class="contact-info-item">
+          <div class="info-label">Email</div>
+          <div class="info-value">
+            <a href="mailto:faresakrm944@gmail.com" id="copyEmailBtn" class="copy-email" title="Click to copy">
+              faresakrm944@gmail.com <i class="fas fa-copy" style="font-size:12px; margin-left:5px; opacity:0.6;"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="info-label">Phone</div>
+          <div class="info-value">
+            <a href="tel:+201277188784">+20 127 718 8784</a>
+          </div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="info-label">Location</div>
+          <div class="info-value">Smouha, Alexandria, Egypt</div>
+        </div>
+
+        <div class="contact-info-item">
+          <div class="info-label">Social Media</div>
+          <div class="social-links">
+            <a href="https://www.linkedin.com/in/fares-akram/" target="_blank" title="LinkedIn">
+              <i class="fab fa-linkedin-in"></i>
+            </a>
+            <a href="https://www.facebook.com/fares.akrm.7/" target="_blank" title="Facebook">
+              <i class="fab fa-facebook-f"></i>
+            </a>
+            <a href="https://www.instagram.com/faresakram_11/" target="_blank" title="Instagram">
+              <i class="fab fa-instagram"></i>
+            </a>
+            <a href="https://wa.me/201277188784" target="_blank" title="WhatsApp">
+            </a>
+          </div>
+        </div>
+
+        <!-- Re-added missing image at the bottom of the contact info section -->
+        <div class="contact-image-container" style="margin-top: 40px; border-radius: 15px; overflow: hidden; border: 1px solid var(--border);">
+          <img src="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-photo4.jpg.JPG" alt="Fares Akram" style="width: 100%; display: block; filter: grayscale(20%); transition: filter 0.4s;">
+        </div>
+      </div>
+
+      <!-- Dynamic Contact Form Right -->
+      <div class="contact-form-wrap">
+        <form id="contactForm" class="contact-form" novalidate>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="contactName">Your Name <span class="req">*</span></label>
+              <input type="text" id="contactName" placeholder="Ahmed Mohamed" required>
+            </div>
+            <div class="form-group">
+              <label for="contactEmail">Email Address <span class="req">*</span></label>
+              <input type="email" id="contactEmail" placeholder="ahmed@email.com" required>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="contactSubject">Subject <span class="req">*</span></label>
+            <input type="text" id="contactSubject" placeholder="Project Collaboration / Job Opportunity..." required>
+          </div>
+          <div class="form-group">
+            <label for="contactMessage">Message <span class="req">*</span></label>
+            <textarea id="contactMessage" rows="5" placeholder="Tell me about your project or opportunity..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit-btn" id="formSubmitBtn">
+            <i class="fab fa-whatsapp" style="margin-right:8px;"></i> Send via WhatsApp
+          </button>
+          <p class="form-note">* Your message will be sent directly to my WhatsApp. I typically reply within a few hours.</p>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <footer class="jumbo-footer">
+    <div class="jumbo-content">
+      <h2>HAVE AN IDEA?</h2>
+      <a href="mailto:faresakrm944@gmail.com" class="jumbo-link">LET'S TALK.</a>
+      <div class="footer-photo">
+        <img src="https://cdn.jsdelivr.net/gh/faresakrm11111-lab/my-images/fares-photo4.jpg.JPG" alt="Fares Akram">
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>&copy; 2025 Fares Akram Mohamed. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Project Drawer Modal -->
+  <div class="project-drawer-overlay" id="drawerOverlay"></div>
+  <div class="project-drawer" id="projectDrawer">
+    <div class="drawer-header">
+      <h3 id="drawerTitle">Project Title</h3>
+      <button class="drawer-close" aria-label="Close Drawer" id="drawerClose"><i class="fas fa-times"></i></button>
+    </div>
+    <div class="drawer-body">
+      <img id="drawerImage" src="" alt="Project Image" style="width: 100%; border-radius: 12px; margin-bottom: 24px; display: none; object-fit: cover; max-height: 300px;">
+      <div class="drawer-section">
+        <h4><i class="fas fa-exclamation-circle"></i> The Challenge</h4>
+        <p id="drawerChallenge">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.</p>
+      </div>
+      <div class="drawer-section">
+        <h4><i class="fas fa-lightbulb"></i> The Strategy</h4>
+        <p id="drawerStrategy">Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat.</p>
+      </div>
+      <div class="drawer-section">
+        <h4><i class="fas fa-chart-line"></i> The Results</h4>
+        <p id="drawerResults">Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur. Excepteur sint occaecat cupidatat non proident.</p>
+      </div>
+      <a href="#" id="drawerLink" target="_blank" class="btn btn-primary" style="width: 100%; text-align: center; margin-top: 20px;">View Reference ↗</a>
+    </div>
+  </div>
+
+<div class="mouse-glow" id="mouseGlow"></div>
+
+<!-- Toast Notification -->
+<div class="toast" id="toastNotif"></div>
+<!-- Libraries -->
+<script defer src="https://cdn.jsdelivr.net/npm/particles.js@2.0.0/particles.min.js"></script>
+<script defer src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+<script defer data-cfasync="false" src="/cdn-cgi/scripts/5c5dd728/cloudflare-static/email-decode.min.js"></script>
+<!-- Lenis Smooth Scroll -->
+<script src="https://unpkg.com/@studio-freight/lenis@1.0.39/dist/lenis.min.js"></script>
+<!-- Vanilla Tilt 3D -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/vanilla-tilt/1.8.1/vanilla-tilt.min.js"></script>
+
+<script defer src="js/script.js"></script>
+</body>
+</html>

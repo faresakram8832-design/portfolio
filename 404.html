@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>404 - Page Not Found | Fares Akram</title>
+  
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  
+  <style>
+    .error-page {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    
+    .error-code {
+      font-size: clamp(100px, 20vw, 250px);
+      font-family: 'Playfair Display', serif;
+      font-weight: 900;
+      color: rgba(212, 175, 55, 0.1);
+      line-height: 1;
+      margin-bottom: -40px;
+      position: relative;
+      z-index: 1;
+    }
+    
+    .error-content {
+      position: relative;
+      z-index: 2;
+      max-width: 600px;
+    }
+    
+    .error-content h1 {
+      font-size: clamp(24px, 4vw, 40px);
+      margin-bottom: 20px;
+      color: var(--text);
+    }
+    
+    .error-content p {
+      color: var(--text-dim);
+      font-size: 18px;
+      margin-bottom: 40px;
+      line-height: 1.6;
+    }
+    
+    .aurora-bg {
+      opacity: 0.3;
+    }
+  </style>
+</head>
+<body data-theme="dark">
+  <div class="cursor-dot" data-cursor-dot></div>
+  <div class="cursor-outline" data-cursor-outline></div>
+  
+  <div class="error-page">
+    <div class="aurora-bg">
+      <div class="aurora aurora-1"></div>
+      <div class="aurora aurora-2"></div>
+      <div class="aurora aurora-3"></div>
+    </div>
+    
+    <div class="error-code">404</div>
+    <div class="error-content">
+      <h1>Lost in the Digital Space?</h1>
+      <p>Even the best marketing campaigns hit a dead end sometimes. The page you're looking for seems to have rebranded or moved.</p>
+      <a href="index.html" class="btn btn-primary">Back to Homepage</a>
+    </div>
+  </div>
+
+  <script>
+    // Custom Cursor
+    const cursorDot = document.querySelector('[data-cursor-dot]');
+    const cursorOutline = document.querySelector('[data-cursor-outline]');
+    
+    if (cursorDot && cursorOutline && window.matchMedia("(min-width: 769px)").matches) {
+      window.addEventListener('mousemove', (e) => {
+        const posX = e.clientX;
+        const posY = e.clientY;
+
+        cursorDot.style.left = `${posX}px`;
+        cursorDot.style.top = `${posY}px`;
+
+        cursorOutline.animate({
+          left: `${posX}px`,
+          top: `${posY}px`
+        }, { duration: 500, fill: "forwards" });
+      });
+
+      document.querySelectorAll('a, button').forEach(el => {
+        el.addEventListener('mouseenter', () => {
+          cursorOutline.style.width = '60px';
+          cursorOutline.style.height = '60px';
+          cursorOutline.style.backgroundColor = 'rgba(212, 165, 116, 0.1)';
+        });
+        el.addEventListener('mouseleave', () => {
+          cursorOutline.style.width = '40px';
+          cursorOutline.style.height = '40px';
+          cursorOutline.style.backgroundColor = 'transparent';
+        });
+      });
+    }
+  </script>
+</body>
+</html>
